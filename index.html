@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro a Google Sheet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Registrar datos</h1>
+    <p class="sub">Ingresa Nombre, ID y Color favorito.</p>
+
+    <form id="form">
+      <label>
+        Nombre
+        <input id="name" type="text" autocomplete="name" required />
+      </label>
+
+      <label>
+        ID
+        <input id="id" type="text" inputmode="numeric" required />
+      </label>
+
+      <label>
+        Color favorito
+        <input id="color" type="color" value="#38bdf8" required />
+      </label>
+
+      <button id="btn" type="submit">Guardar en Sheet</button>
+
+      <div id="msg" class="msg" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
